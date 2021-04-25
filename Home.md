@@ -26,6 +26,6 @@ LaunchDaemon post-install script - https://github.com/DmitriAltum/KandjiNotify/b
 
 ## Workflow logic
 
-The notification script makes use of the built-in Kandji Agent `Alert` function to inform users when the last auto-app has been installed. You can adjust what the alert says in the `KandjiNotify.sh` file. After alerting the user, the script self-destructs in order to prevent additional alerts from being created anytime that auto-app is modified.
+The notification script makes use of the built-in Kandji Agent `Alert` function to inform users when the last auto-app has been installed. You can adjust what the alert says in the `kandjinotify.sh` file. After alerting the user, the script self-destructs in order to prevent additional alerts from being created anytime that auto-app is modified.
 
 The LaunchDaemon (com.dmitri.KandjiNotify.plist) takes advantage of the `WatchPaths` functionality to watch for modifications to a set path. You will want to edit this file to make it watch for the last auto-app that will be installed by Kandji.
