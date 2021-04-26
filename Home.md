@@ -3,6 +3,7 @@
 Created on 4/23/2021 - The purpose of these scripts & LaunchDaemon is to monitor a file path and alert the end-user of a device when Kandji is done with enrollment actions on their device.
 
 v1.0 - Original
+
 v1.1 - Added LaunchDaemon pre-install script to account for already enrolled devices.
 
 
