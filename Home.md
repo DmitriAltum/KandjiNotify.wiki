@@ -26,8 +26,6 @@ LaunchDaemon post-install script - https://github.com/DmitriAltum/KandjiNotify/b
 
 1. Zip the [kandjinotify.sh](https://github.com/DmitriAltum/KandjiNotify/blob/main/kandjinotify.sh) file and upload it into Kandji as a Custom App. Set the unzip location to `/tmp/` and add the [post-install script](https://github.com/DmitriAltum/KandjiNotify/blob/main/ScriptPostInstall).
 
-![](https://drive.google.com/file/d/1CyZzqkX_b85vtoBgUtSm1h634qKlcYco/view?usp=sharing)
-
 2. Zip the [com.dmitri.KandjiNotify.plist](https://github.com/DmitriAltum/KandjiNotify/blob/main/com.dmitri.KandjiNotify.plist) file and upload it into Kandji as a Custom App. Set the unzip location to `/tmp/` and add both the [pre-install script](https://github.com/DmitriAltum/KandjiNotify/blob/main/LaunchDaemonPreInstall) and [post-install script](https://github.com/DmitriAltum/KandjiNotify/blob/main/LaunchDaemonPostInstall).
 
 **Please note that you can freely change the names, however, you will also need to modify the scripts to account for the new names.**
